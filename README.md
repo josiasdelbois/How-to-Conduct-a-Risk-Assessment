@@ -1,114 +1,117 @@
-# Enterprise Cybersecurity Risk Assessment  
-Antenna Project cover photo  
+# Enterprise Cybersecurity Risk Assessment Project  
+Photo place holder 
 
 📘 **Introduction**  
-This project documents the process of conducting a cybersecurity risk assessment for an **enterprise IT environment**. The assessment focuses on identifying, analyzing, and mitigating risks to business-critical assets such as corporate networks, data centers, employee endpoints, and sensitive organizational data.  
+This project documents the process of conducting a cybersecurity risk assessment for an enterprise IT environment. The assessment focuses on identifying risks to business-critical assets such as enterprise networks, data centers, cloud platforms, employee endpoints, and sensitive corporate data. By applying Governance, Risk, and Compliance (GRC) principles, this project simulates how IT and security teams assess and mitigate risks in large-scale organizations.  
 
-By applying Governance, Risk, and Compliance (GRC) principles, this project simulates how IT and security teams manage cybersecurity risks in a real-world enterprise environment.  
+This project is designed to practice enterprise-level risk identification, analysis, and mitigation planning, while aligning with business continuity, compliance, and security frameworks.  
 
 ---
 
 🎯 **Objectives**  
-- Identify and assess cybersecurity risks across enterprise networks, servers, endpoints, and applications.  
-- Create documentation to evaluate and prioritize identified risks.  
-- Develop mitigation strategies to reduce impact on business continuity.  
-- Apply GRC principles to align with compliance frameworks (e.g., NIST CSF, ISO 27001, PCI DSS).  
+- Identify and assess cybersecurity risks across an enterprise IT infrastructure.  
+- Evaluate risks in data centers, cloud platforms, and hybrid environments.  
+- Develop prioritized mitigation strategies with business impact in mind.  
+- Apply GRC principles to ensure compliance with industry standards (NIST, ISO 27001, CIS).  
+- Create enterprise-ready documentation for leadership and auditors.  
 
 ---
 
-📌 **Prerequisites**  
-- Working knowledge of cybersecurity concepts (threats, vulnerabilities, assets).  
-- Familiarity with Microsoft Excel/Google Sheets and Word/Google Docs.  
-- Understanding of enterprise IT components (servers, AD, VPNs, firewalls, cloud services).  
+🚀 **Skills Learned**  
+- Enterprise Risk Identification (data centers, endpoints, cloud, third-party vendors)  
+- Risk Analysis & Prioritization (likelihood, impact, criticality levels)  
+- Mitigation Strategies (security controls, policies, incident response)  
+- Regulatory Alignment (NIST CSF, ISO 27001, GDPR, HIPAA, PCI-DSS)  
+- IT Documentation (risk reports, mitigation plans, compliance evidence)  
 
 ---
 
-🧭 **Project Scope**  
-For this project, you will assess an enterprise IT infrastructure that includes:  
-- **Core network infrastructure** (switches, firewalls, routers).  
-- **Servers** (Active Directory, file servers, application servers).  
-- **Endpoints** (employee laptops, desktops, mobile devices).  
-- **Cloud services** (email, SaaS platforms, cloud storage).  
-- **Business data** (customer information, financial data, proprietary IP).  
-
-The main goals are to identify potential vulnerabilities, assess the likelihood and impact of risks, and recommend mitigation strategies.  
+🔧 **Tools Used**  
+- Microsoft Excel / Power BI (risk register, reporting dashboards)  
+- NIST CSF, ISO 27001, CIS Controls (framework alignment)  
+- Vulnerability Scanners (Nessus, OpenVAS)  
+- Cloud Security Tools (Azure Security Center, AWS Security Hub)  
+- Documentation Platforms (Confluence, SharePoint, GitHub)  
 
 ---
 
-### Part 1: Risk Identification  
-**Define the Scope**  
-Select enterprise assets and systems that will be included in the assessment.  
-Example scope: Corporate AD domain, company file server, employee laptops, and cloud email system.  
+🧪 **Project Walkthrough**  
 
-**Identify Assets**  
-Examples of assets: AD domain controllers, ERP system, HR databases, employee laptops, company Wi-Fi network.  
+✅ **Step 1: Asset Identification**  
+- Catalog enterprise assets including servers, endpoints, applications, cloud resources, and third-party services.  
+- Classify assets by business criticality.  
 
-**Identify Threats**  
-Examples: ransomware attacks, phishing campaigns, insider threats, DDoS on web applications.  
+✅ **Step 2: Threat & Vulnerability Assessment**  
+- Identify potential threats (insider threats, ransomware, DDoS, supply chain risks).  
+- Map vulnerabilities to enterprise assets using scanning tools and compliance checklists.  
 
-**Identify Vulnerabilities**  
-Examples: outdated software, weak password policies, misconfigured firewalls, lack of MFA.  
+✅ **Step 3: Risk Analysis & Prioritization**  
+- Assess risks based on **likelihood** and **business impact**.  
+- Assign criticality scores to prioritize remediation.  
+- Document findings in a centralized risk register.  
 
-**Document Findings (Risk Identification Table)**  
+✅ **Step 4: Mitigation & Control Planning**  
+- Recommend enterprise-grade security controls (firewalls, SIEM, MFA, encryption).  
+- Propose governance policies (incident response, vendor risk management).  
+- Align mitigation strategies with NIST and ISO 27001 standards.  
 
-| Asset              | Threat             | Vulnerability             |  
-|--------------------|-------------------|---------------------------|  
-| File Server        | Ransomware        | Outdated patches          |  
-| Employee Laptops   | Phishing          | No MFA on email accounts  |  
-| Company Wi-Fi      | Unauthorized Access | Weak WPA2 password       |  
-| Cloud Email        | Data Breach       | Misconfigured permissions |  
-
----
-
-### Part 2: Risk Analysis and Evaluation  
-Evaluate each risk by considering **likelihood** and **impact**.  
-
-**Risk Analysis Table Example**  
-
-| Asset            | Threat         | Vulnerability           | Likelihood (1-5) | Impact (1-5) | Risk Level |  
-|------------------|---------------|-------------------------|------------------|--------------|------------|  
-| File Server      | Ransomware    | Outdated patches        | 4                | 5            | 20         |  
-| Employee Laptops | Phishing      | No MFA on email accounts| 3                | 4            | 12         |  
-| Company Wi-Fi    | Unauthorized  | Weak WPA2 password      | 3                | 3            | 9          |  
-| Cloud Email      | Data Breach   | Misconfigured access    | 2                | 5            | 10         |  
+✅ **Step 5: Reporting & Compliance Alignment**  
+- Generate executive-ready reports summarizing high-priority risks.  
+- Document compliance evidence for audits (GDPR, HIPAA, PCI-DSS as applicable).  
+- Deliver ongoing monitoring and continuous improvement plan.  
 
 ---
 
-### Part 3: Risk Mitigation and Documentation  
-Propose mitigation strategies and re-evaluate risks after applying them.  
+📊 **Example Documentation Tables**  
 
-**Risk Mitigation Plan Example**  
-
-| Risk ID | Asset            | Threat        | Mitigation Action                  | New Likelihood | New Impact | New Risk Level | Responsible Party | Completion Date |  
-|---------|-----------------|---------------|-----------------------------------|----------------|------------|----------------|------------------|----------------|  
-| 1       | File Server     | Ransomware    | Apply regular security patches     | 2              | 5          | 10             | IT Ops           | 2025-09-30     |  
-| 2       | Employee Laptops| Phishing      | Enable MFA on email accounts       | 1              | 4          | 4              | Security Team    | 2025-09-30     |  
-| 3       | Company Wi-Fi   | Unauthorized  | Enforce WPA3 + strong passwords    | 1              | 3          | 3              | Network Admin    | 2025-10-15     |  
-| 4       | Cloud Email     | Data Breach   | Configure least-privilege access   | 1              | 4          | 4              | Cloud Admin      | 2025-09-25     |  
+### Risk Identification Table  
+| Asset              | Threat               | Vulnerability                        | Potential Impact        | Owner        |  
+|--------------------|---------------------|--------------------------------------|-------------------------|--------------|  
+| Data Center Server | Ransomware Attack   | Unpatched OS                         | Data loss, downtime     | IT Security  |  
+| Employee Laptops   | Phishing            | Lack of security awareness training  | Credential theft        | HR / IT      |  
+| Cloud Storage      | Misconfiguration    | Publicly exposed S3 bucket           | Data breach             | Cloud Team   |  
+| Vendor Systems     | Supply Chain Attack | Weak vendor security controls        | Business disruption     | Procurement  |  
 
 ---
 
-### Part 4: Final Report and Recommendations  
-**Executive Summary**  
-Summarize the enterprise assets assessed, key risks, and mitigation strategies.  
-
-**Risk Identification Summary**  
-Provide a list of the assets, threats, and vulnerabilities identified.  
-
-**Risk Analysis Summary**  
-Highlight the highest priority risks based on likelihood and impact.  
-
-**Mitigation Plan Summary**  
-Outline actions, responsible parties, and completion dates.  
-
-**Conclusion**  
-Recommend next steps: regular vulnerability scans, quarterly risk reviews, staff awareness training, and compliance audits.  
+### Risk Analysis Table  
+| Risk ID | Asset              | Likelihood | Impact | Risk Score (LxI) | Priority |  
+|---------|--------------------|------------|--------|------------------|----------|  
+| R1      | Data Center Server | High       | High   | 9 (Critical)     | 🔴 High |  
+| R2      | Employee Laptops   | Medium     | High   | 6 (Major)        | 🟠 Med  |  
+| R3      | Cloud Storage      | Medium     | High   | 6 (Major)        | 🟠 Med  |  
+| R4      | Vendor Systems     | Low        | High   | 3 (Moderate)     | 🟡 Low  |  
 
 ---
 
-📋 **Deliverables**  
-- Risk Identification Table (Excel/Google Sheets)  
-- Risk Analysis Table (Excel/Google Sheets)  
-- Risk Mitigation Plan (Excel/Google Sheets)  
-- Final Risk Assessment Report (Word/Google Docs / PDF)  
+### Risk Mitigation Plan Example  
+| Risk ID | Recommended Control                 | Type of Control | Owner        | Status       |  
+|---------|-------------------------------------|-----------------|--------------|--------------|  
+| R1      | Implement regular patch management  | Preventive      | IT Security  | In Progress  |  
+| R2      | Conduct phishing awareness training | Detective/Preventive | HR/IT | Planned      |  
+| R3      | Enable encryption & access controls | Preventive      | Cloud Team   | Completed    |  
+| R4      | Strengthen vendor security reviews  | Detective       | Procurement  | In Progress  |  
 
+---
+
+📸 **Project Images**  
+- Risk Register (Excel or Power BI dashboard)  
+- Risk Heatmap (likelihood vs. impact)  
+- Compliance Mapping Table (controls vs. frameworks)  
+- Sample Vulnerability Scan Results  
+- Executive Summary Report (redacted for demo)  
+
+---
+
+🔑 **Key Takeaways**  
+- Successfully conducted a cybersecurity risk assessment simulating an enterprise IT environment.  
+- Learned how to identify and prioritize risks across data centers, cloud, and hybrid systems.  
+- Practiced creating compliance-ready documentation and reporting for executives and auditors.  
+- Applied GRC principles to align security operations with enterprise business needs.  
+
+---
+
+📎 **References**  
+- [NIST Cybersecurity Framework](https://www.nist.gov/cyberframework)  
+- [ISO 27001 Standard](https://www.iso.org/isoiec-27001-information-security.html)  
+- [CIS Controls](https://www.cisecurity.org/controls)  
